@@ -58,7 +58,7 @@ Ask me about **Python, NLP, Transformers, Scikit-Learn, YOLO, Dagster, React, Ja
   <a href="https://solomontsegaportfolio.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139" alt="Portfolio" />
   </a>
-  <a href="https://www.leetcode.com/soltse" target="_blank">
+  <a href="https://www.leetcode.com/solomon_tsega" target="_blank">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
   </a>
   <a href="https://www.hackerrank.com/profile/tsegasolomon538" target="_blank">
