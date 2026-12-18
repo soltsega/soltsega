@@ -77,7 +77,7 @@ Ask me about **Python, NLP, Transformers, Scikit-Learn, YOLO, Dagster, React, Ja
 ## GitHub Trophies
 
 <p align="center">
-<img width="162" height="103" alt="image" src="https://github.com/user-attachments/assets/b479d981-d62c-428f-8efd-b19b4ae0bc08" />
+<img width="121" height="103" alt="image" src="https://github.com/user-attachments/assets/b479d981-d62c-428f-8efd-b19b4ae0bc08" />
   
 </p>
 
