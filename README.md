@@ -81,6 +81,8 @@ Ask me about **Python, NLP, Transformers, Scikit-Learn, YOLO, Dagster, React, Ja
 </p>
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="divider" />
+<img src="<img width="296" height="296" alt="image" src="https://github.com/user-attachments/assets/2a707088-9fe9-47c9-9da8-03e62d4f6b8b" />
+" alt="divider" />
 
 ## Tech Stack
 
